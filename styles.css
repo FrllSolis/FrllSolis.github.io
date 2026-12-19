@@ -142,7 +142,7 @@ p {
   width: 165px;
   height: 165px;
   object-fit: cover;
-  border-radius: 8px; /* Cambia a 8px si prefieres bordes cuadrados */
+  border-radius: 0; /* Cambia a 8px si prefieres bordes cuadrados */
   border: 1px solid var(--border);
   background-color: var(--surface);
   display: block;
