@@ -139,8 +139,8 @@ p {
 }
 
 .profile-photo img {
-  width: 180px;
-  height: 180px;
+  width: 200px;
+  height: 200px;
   object-fit: cover;
   border-radius: 0; /* Cambia a 8px si prefieres bordes cuadrados */
   border: 1px solid var(--border);
